@@ -406,6 +406,13 @@ Thanks to everyone who has contributed to TorchCode.
                     <sub><b>ThierryHJ</b></sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/lvkexin559">
+                    <img src="https://avatars.githubusercontent.com/u/57932238?v=4" width="100;" alt="lvkexin559"/>
+                    <br />
+                    <sub><b>lvkexin559</b></sub>
+                </a>
+            </td>
 		</tr>
 	<tbody>
 </table>
